@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"/>
+    <link rel="stylesheet" href="./output.css">
+    <title>Document</title>
+</head>
+<body class="bg-Fadedwhite">
+    <section class="h-screen bg-Fadedwhite relative">
+        <figure>
+            <img src="" alt="">
+        </figure>
+        <div id="tabs" class="grid grid-cols-5 bg-white border-b-Gray2">
+            <div id="tab1" class="tab border-b-[4px] border-b-Turquoise border-e-[1px] border-e-Gray2 p-md2">
+                <h4 class="text-[12px] text-Coral font-[700]">Current</h4>
+                <h3 class="text-[18px] font-[600] text-Primary">1.Search</h3>
+                <p class="text-[14px] text-Gray3">Search for your property</p>
+            </div>
+            <div id="tab2" class="tab border-b-[4px] border-b-Turquoise border-e-[1px] border-e-Gray2 p-md2 disabled">
+                <div class="flex justify-between items-center">
+                    <h4 class="text-[12px] text-Coral font-[700]">Not Yet Done</h4>
+                    <div class="flex gap-1">
+                        <div id="f2fTab31" class="f2fTab3 w-[12px] h-[12px] rounded-full bg-Coral border-[1px] border-Coral "></div>
+                        <div id="f2fTab32" class="f2fTab3 w-[12px] h-[12px] rounded-full bg-Coral border-[1px] border-Coral "></div>
+                        <div id="f2fTab33" class="f2fTab3 w-[12px] h-[12px] rounded-full bg-Coral border-[1px] border-Coral "></div>
+                    </div>
+                </div>
+                <h3 class="text-[18px] font-[600] text-Primary">2.Adjust</h3>
+                <p class="text-[14px] text-Gray3">About your property</p>
+            </div>
+            <div id="tab3" class="tab border-b-[4px] border-b-Turquoise border-e-[1px] border-e-Gray2 p-md2 disabled">
+                <h4 class="text-[12px] text-Coral font-[700]">Not Yet Done</h4>
+                <h3 class="text-[18px] font-[600] text-Primary">3.Set Goal</h3>
+                <p class="text-[14px] text-Gray3">Rating of your property</p>
+            </div>
+            <div id="tab4" class="tab border-b-[4px] border-b-Turquoise border-e-[1px] border-e-Gray2 p-md2 disabled">
+                <h4 class="text-[12px] text-Coral font-[700]">Not Yet Done</h4>
+                <h3 class="text-[18px] font-[600] text-Primary">4.Review Package</h3>
+                <p class="text-[14px] text-Gray3">Outcome</p>
+            </div>
+            <div id="tab5" class="tab border-b-[4px] border-b-Turquoise border-e-[1px] border-e-Gray2 p-md2 disabled">
+                <h4 class="text-[12px] text-Coral font-[700]">Not Yet Done</h4>
+                <h3 class="text-[18px] font-[600] text-Primary">5.Take Action</h3>
+                <p class="text-[14px] text-Gray3">Find Installer</p>
+            </div>
+        </div>
+        <div id="form-sections">
+            <div id="section1" class="form-section">
+                <!-- Content for the second step (Search) -->
+                <div class="mt-[85px] rounded-xl bg-white w-xl p-base mx-auto">
+                    <h2 class="text-Black text-SM font-bold">To get started: Search for your property</h2>
+                    <p class="text-XS2 text-Gray3 mt-[4px]">Search for an address or select the “Retrofit Plan Code” tab to resume an existing journey.</p>
+                    <div>
+                        <div class="flex border-Gray2 border-b-[1px] mt-[15px]">
+                            <div class="border-Turquoise border-b-[3px] text-XS2 font-bold text-Primary p-md">New Search</div>
+                            <div class="text-XS2 font-bold text-Gray4 p-md">Resume Previous Search</div>
+                        </div>
+                        <div>
+                            <form action="" class="mt-6">
+                                <div class="flex gap-x-4 transition-all">
+                                    <input id="postCodeInput" name="postcode" value="342001" type="text" placeholder="Search Postcode" class="bg-Gray rounded-2xl p-xs text-XS2 flex-grow outline-Turquoise">
+                                    <button id="searchButton" class="text-XS2 text-Primary font-bold p-es border-[1px] border-Primary rounded-2xl outline-none">Search Postcode</button>
+                                </div>
+                                <div id="addressSection" class="mt-4 text-XS2 hidden">
+                                    <select id="countries" class="outline-Turquoise w-full p-xs rounded-2xl border-[1px] border-Gray2">
+                                        <option selected>Select Address</option>
+                                        <option >10 Buckingham Palace Road, London, SW1A 1AA</option>
+                                        <option >22 Westminster Abbey Street, London, SW1A 1AA </option>
+                                        <option >35 Downing Street, London, SW1A 1AA </option>
+                                        <option >48 Trafalgar Square, London, SW1A 1AA</option>
+                                        <option >57 Victoria Embankment, London, SW1A 1AA</option>
+                                        <option >14 Parliament Square, London, SW1A 1AA</option>
+                                        <option >29 St. James's Park, London, SW1A 1AA</option>
+                                      </select>
+                                </div>
+                                <div class="flex justify-between mt-4"> 
+                                    <button id="cancelButton" class="text-XS2 text-Primary font-bold p-es border-Primary border-[1px] rounded-2xl w-97">Cancel</button> 
+                                    <button id="submit1" class="submit-button text-XS2 text-Gray2 bg-white font-bold p-es border-Gray2 border-[1px] rounded-2xl w-97 transition-all" >Submit</button> 
+                                    <!-- set this buton diasabled -->
+                                </div> 
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="section2" class="form-section hidden">
+                <!-- Content for the second step (Adjust) -->
+                <section class="bg-Primary flex justify-between p-2xl text-white items-center">
+                    <h3 id="addCode" class="capitalize font-bold">dsafaa</h3>
+                    <div class="flex gap-4">
+                        <p class="text-right text-XS2">This is your Retrofit Plan Code. <br>
+                            Keep it to resume your journey later.</p>
+                        <h3 class="bg-Yellow bg-opacity-20 text-Yellow uppercase text-SM p-xl rounded-[3px]">asdf</h3>
+                    </div>
+                </section>
+                <section class="lg:w-1170 box-border mx-auto mt-[18px] ">
+                    
+                    <div class=" px-6 rounded-lg">
+                        <form action="">
+                            <div class="f2fMainDivs">
+                                <div class="flex justify-between bg-white p-6 mt-18 shadow-yellow rounded-[16px] border-[1px] border-[#F3A15333]">
+                                    <div class="flex gap-3 items-center">
+                                        <span class="p-4-12 border-[2px] h-[79px] w-[50px] border-F3A153 text-center flex justify-center items-center  font-bold text-black rounded-[8px] text-SM shadow-lightYellow">E</span>
+                                        <article>
+                                            <h3 class="font-bold text-SM">Current EPC Rating</h3>
+                                            <p class="text-13 text-808080 font-semibold">This EPC rating is based on an assessment published on the 13th April 2011</p>
+                                            <p class="text-13 mt-2 text-Gray3">Status: <span class="italic font-bold text-Primary">Invalid</span></p>
+                                        </article>
+                                    </div>
+                                    <figure><img src="" alt=""></figure>
+                                </div>
+                                <div class="mt-18">
+                                    <h3 class="text-Black text-SM font-bold">Let's start with general information about your property</h3>
+                                    <p class="text-Gray5 font-semibold text-16-22 mt-1">According to the latest Energy Performance Certificate (EPC) your property is:</p>
+                                </div>
+                                <div class="border-b-Gray2 border-b-[2px] flex justify-between text-16-22 font-bold mt-18 text-Primary ">
+                                    <div id="tab21" class="tab2 p-8-20">Type of Property</div>
+                                    <div id="tab22" class="tab2 p-8-20">Age of Property</div>
+                                    <div id="tab23" class="tab2 p-8-20">Floor Area</div>
+                                </div>
+                                <section id="section21" class="form-2ndsection mt-6">
+                                    <div>
+                                        <h3 class="uppercase font-bold text-SM tracking-widest">Property is a</h3>
+                                        <div id="#" class="grid grid-cols-5 gap-[14px] justify-between mt-4 font-semibold text-16-22 text-center text-Primary">
+                                            <button type="button" class="p-3 rounded-md border-[1px] border-Gray2 Sec2BTN outline-none"><p>House</p></button>
+                                            <button type="button" class="p-3 rounded-md border-[1px] border-Gray2 Sec2BTN outline-none"><p>Flat</p></button>
+                                            <button type="button" class="p-3 rounded-md border-[1px] border-Gray2 Sec2BTN outline-none"><p>Maisonette</p></button>
+                                            <button type="button" class="p-3 rounded-md border-[1px] border-Gray2 Sec2BTN outline-none"><p>Bunglow</p></button>
+                                            <button type="button" class="p-3 rounded-md border-[1px] border-Gray2 Sec2BTN outline-none"><p>Park Home</p></button>
+                                        </div>
+                                    </div>
+                                    <div class="mt-7">
+                                        <h3 class="uppercase font-bold text-SM tracking-widest">House is a</h3>
+                                        <div class="flex gap-[14px] mt-4 font-semibold text-16-22 text-center text-Primary">
+                                            <button type="button" class="p-3 rounded-md border-[1px] border-Gray2 Sec2BTN outline-none"><p>Detached</p></button>
+                                            <button type="button" class="p-3 rounded-md border-[1px] border-Gray2 Sec2BTN outline-none"><p>Semi-detached</p></button>
+                                            <button type="button" class="p-3 rounded-md border-[1px] border-Gray2 Sec2BTN outline-none"><p>Mid-terrace</p></button>
+                                            <button type="button" class="p-3 rounded-md border-[1px] border-Gray2 Sec2BTN outline-none"><p>End of terrace</p></button>
+                                        </div>
+                                    </div>
+                                    <div class="flex justify-between mt-6" >
+                                        <button type="button" class="backBTN2 border-[1px] border-Primary text-Primary rounded-2xl p-es text-13 font-semibold w-97 h-40">Cancle</button>
+                                        <button type="button" id="Sec2SubmitBTN1" class="submitBTN2 bg-Primary text-white rounded-2xl text-13 p-es font-semibold w-97 h-40">Confirm</button>
+                                    </div>
+                                </section>
+                                <section id="section22" class="form-2ndsection hidden">
+                                    <!-- Content of Section 2 -->
+                                        <div class="w-[561px] mx-auto text-center">
+                                        <p class="text-XS2 w-full mt-7">According to the latest EPC certificate your property is...</p>
+                                        <select name="" id="" class="border-[1px] border-Gray2 rounded-2xl p-es text-XS2 text-Primary w-full mt-[10px] outline-none relative">
+                                            <option value="" selected>1930s</option>
+                                            <option value="" selected>2004s</option>
+                                        </select>
+                                        </div>
+                                    <div class="flex justify-between mt-6" >
+                                        <button type="button" class="backBTN2 border-[1px] border-Primary text-Primary rounded-2xl p-es text-13 font-semibold w-97 h-40">Cancle</button>
+                                        <button type="button" id="Sec2SubmitBTN2" class="submitBTN2 bg-Primary text-white rounded-2xl text-13 p-es font-semibold w-97 h-40">Confirm</button>
+                                    </div>
+                                </section>
+                                <section id="section23" class="form-2ndsection hidden">
+                                    <!-- Content of Section 3 -->
+                                    <div class="w-[561px] mx-auto text-center mt-7">
+                                        <p class="text-XS2 w-full">Enter the total floor area of your property</p>
+                                        <div class="flex bg-white border-[1px] border-Gray2 rounded-2xl items-center mt-[10px]">
+                                            <div class="bg-Gray2 gap-2 p-[10px_0_10px_8px] rounded-[30px_0_0_30px] items-center">
+                                                <button class="text-12 font-bold p-4-16 bg-Coral text-white rounded-2xl">SQFT</button>
+                                                <button class="text-12 font-bold p-4-16">SQM</button>
+                                            </div>
+                                            <input id="floorAreaInput" class="flex-grow outline-none px-3" placeholder="1260" type="tel" name="" id="">
+                                            <div class="flex gap-1 pe-[8px]">
+                                                <button id="incrementBtn" type="button" class="w-[24px] h-[24px] bg-Gray2 rounded-full text-[12px]"><i class="fa-solid fa-chevron-up"></i></button>
+                                                <button id="decrementBtn" type="button" class="w-[24px] h-[24px] bg-Gray2 rounded-full text-[12px]"><i class="fa-solid fa-chevron-down"></i></button>
+                                            </div>
+                                        </div>
+                                        </div>
+                                    <div class="flex justify-between mt-6" >
+                                        <button type="button" class="backBTN2 border-[1px] border-Primary text-Primary rounded-2xl p-es text-13 font-semibold w-97 h-40">Cancle</button>
+                                        <button type="button" id="DivF2fSumbmitBTN1" class="goF2FBTN bg-Primary text-white rounded-2xl text-13 p-es font-semibold w-97 h-40">Confirm</button>
+                                    </div>
+                                </section>
+                            </div>
+                            <div class="f2fMainDivs hidden">
+                                <div>
+                                    <div class="mt-18">
+                                        <h3 class="text-Black text-SM font-bold">Thanks, now let's review the main characteristics of your property</h3>
+                                        <p class="text-Gray5 font-semibold text-16-22 mt-1">According to the latest Energy Performance Certificate (EPC) your property has:</p>
+                                    </div>
+                                    <div class="p-[34px_0px_2px] bg-white mt-4 rounded-lg">
+                                        <div class="grid grid-cols-5 pb-[10px] gap-2 px-6 pt-[10px]">
+                                            <!-- the below divs are the tabs for the navigation of 4 form section -->
+                                            <div id="fourthTab31" class="fourthTab3 flex flex-col justify-center items-center text-center pb-6">
+                                                <figure><img src="" alt=""></figure>
+                                                <h4 class="text-16-22 font-bold text-Primary">Heating System</h4>
+                                                <p class="text-XS2 text-Gray5">Boiler and radiators, LPG</p>
+                                            </div>
+                                            <div id="fourthTab32" class="fourthTab3 flex flex-col justify-center items-center text-center pb-6">
+                                                <figure><img src="" alt=""></figure>
+                                                <h4 class="text-16-22 font-bold text-Primary">Heating System</h4>
+                                                <p class="text-XS2 text-Gray5">Boiler and radiators, LPG</p>
+                                            </div>
+                                            <div id="fourthTab33" class="fourthTab3 flex flex-col justify-center items-center text-center pb-6">
+                                                <figure><img src="" alt=""></figure>
+                                                <h4 class="text-16-22 font-bold text-Primary">Heating System</h4>
+                                                <p class="text-XS2 text-Gray5">Boiler and radiators, LPG</p>
+                                            </div>
+                                            <div id="fourthTab34" class="fourthTab3 flex flex-col justify-center items-center text-center pb-6">
+                                                <figure><img src="" alt=""></figure>
+                                                <h4 class="text-16-22 font-bold text-Primary">Heating System</h4>
+                                                <p class="text-XS2 text-Gray5">Boiler and radiators, LPG</p>
+                                            </div>
+                                            <div id="fourthTab35" class="fourthTab3 flex flex-col justify-center items-center text-center pb-6">
+                                                <figure><img src="" alt=""></figure>
+                                                <h4 class="text-16-22 font-bold text-Primary">Heating System</h4>
+                                                <p class="text-XS2 text-Gray5">Boiler and radiators, LPG</p>
+                                            </div>
+                                            <!-- tabs end here -->
+                                        </div>
+
+                                        <!-- section 1 of form 4th -->
+                                        <div class="fouthSec flex justify-between border-t-[1px] p-6 border-Gray">
+                                            <div class="flex">
+                                                <h4 class="text-XS2 text-Primary font-semibold">Update Characteristics </h4>
+                                            </div>
+                                            <!-- this button will help us to navigate throught the 4th form section -->
+                                            <button type="button" class="goBTNfourth outline-none">g0o0o</button>
+                                        </div>  
+                                        <!-- section 2 of form 4th -->
+                                        <div class="fouthSec hidden">
+                                            <div class="w-[561px] mx-auto text-center">
+                                                <p class="text-XS2 w-full mt-7">A main heating system of:</p>
+                                                <select name="" id="" class="border-[1px] border-Gray2 rounded-2xl p-es text-XS2 text-Primary w-full mt-[10px] outline-none relative">
+                                                    <option value="" selected>Biomass</option>
+                                                </select>
+                                                <div class="flex gap-1 justify-center mt-3">
+                                                    <input type="checkbox"><p class="text-XS text-[#333333]">I Don't Know, (Default Values Will Be Used)</p>
+                                                </div>
+                                            </div>
+                                            
+                                            <div class="flex justify-between m-6" >
+                                                <button type="button" class="backBTNfourth border-[1px] border-Primary text-Primary rounded-2xl p-es text-13 font-semibold w-97 h-40">Cancle</button>
+                                                <button type="button" id="" class="goBTNfourth bg-Primary text-white rounded-2xl text-13 p-es font-semibold w-97 h-40">Confirm</button>
+                                            </div>
+                                        </div>
+                                        <!-- section 3rd of the form 4th -->
+                                        <div class="fouthSec hidden">
+                                            <div class="w-[561px] mx-auto text-center">
+                                                <p class="text-XS2 w-full mt-7">A main heating system of:</p>
+                                                <select name="" id="" class="border-[1px] border-Gray2 rounded-2xl p-es text-XS2 text-Primary w-full mt-[10px] outline-none relative">
+                                                    <option value="" selected>Biomass</option>
+                                                </select>
+                                                <div class="flex gap-1 justify-center mt-3">
+                                                    <input type="checkbox"><p class="text-XS text-[#333333]">I Don't Know, (Default Values Will Be Used)</p>
+                                                </div>
+                                            </div>
+                                            
+                                            <div class="flex justify-between m-6" >
+                                                <button type="button" class="backBTNfourth border-[1px] border-Primary text-Primary rounded-2xl p-es text-13 font-semibold w-97 h-40">Cancle</button>
+                                                <button type="button" id="" class="goBTNfourth bg-Primary text-white rounded-2xl text-13 p-es font-semibold w-97 h-40">Confirm</button>
+                                            </div>
+                                        </div>
+                                         <!-- section 4rd of the form 4th -->
+                                         <div class="fouthSec hidden">
+                                            <div class="w-[561px] mx-auto text-center">
+                                                <p class="text-XS2 w-full mt-7">A main heating system of:</p>
+                                                <select name="" id="" class="border-[1px] border-Gray2 rounded-2xl p-es text-XS2 text-Primary w-full mt-[10px] outline-none relative">
+                                                    <option value="" selected>Biomass</option>
+                                                </select>
+                                                <div class="flex gap-1 justify-center mt-3">
+                                                    <input type="checkbox"><p class="text-XS text-[#333333]">I Don't Know, (Default Values Will Be Used)</p>
+                                                </div>
+                                            </div>
+                                            
+                                            <div class="flex justify-between m-6" >
+                                                <button type="button" class="backBTNfourth border-[1px] border-Primary text-Primary rounded-2xl p-es text-13 font-semibold w-97 h-40">Cancle</button>
+                                                <button type="button" id="" class="goBTNfourth bg-Primary text-white rounded-2xl text-13 p-es font-semibold w-97 h-40">Confirm</button>
+                                            </div>
+                                        </div>
+                                         <!-- section 5rd of the form 4th -->
+                                         <div class="fouthSec hidden">
+                                            <div class="fouthSec hidden">
+                                                <div class="w-[561px] mx-auto text-center">
+                                                    <p class="text-XS2 w-full mt-7">A main heating system of:</p>
+                                                    <select name="" id="" class="border-[1px] border-Gray2 rounded-2xl p-es text-XS2 text-Primary w-full mt-[10px] outline-none relative">
+                                                        <option value="" selected>Biomass</option>
+                                                    </select>
+                                                    <div class="flex gap-1 justify-center mt-3">
+                                                        <input type="checkbox"><p class="text-XS text-[#333333]">I Don't Know, (Default Values Will Be Used)</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="flex justify-between m-6" >
+                                                <button type="button" class="backBTNfourth border-[1px] border-Primary text-Primary rounded-2xl p-es text-13 font-semibold w-97 h-40">Cancle</button>
+                                                <button type="button" id="DivF2fSumbmitBTN2" class="goF2FBTN bg-Primary text-white rounded-2xl text-13 p-es font-semibold w-97 h-40">Confirm</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                            </div>
+                            <div class="f2fMainDivs hidden">
+                                <div class="flex justify-between m-6" >
+                                    <button type="button" class="backBTNF2F border-[1px] border-Primary text-Primary rounded-2xl p-es text-13 font-semibold w-97 h-40">Cancle</button>
+                                    <button type="button" id="DivF2fSumbmitBTN3" class="goF2FBTN bg-Primary text-white rounded-2xl text-13 p-es font-semibold w-97 h-40">Confirm</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </section>
+                <section  class="flex justify-between p-md3 w-full">
+                    <div class="flex gap-3">
+                        <button id="backButton1" class="back-button text-XS2 text-Primary font-bold p-es border-Primary border-[1px] rounded-2xl w-97">Back</button>
+                        <button class="text-XS2 text-Gray5 font-bold">Come Back Later</button>
+                    </div>
+                    <button id="submit2" class="submit-button text-XS2 text-Gray2 bg-white font-bold p-es border-Gray2 border-[1px] rounded-2xl transition-all whitespace-nowrap">Save & Continue</button>
+                </section>
+                
+            </div>
+            <div id="section3" class="form-section hidden">
+                <!-- Content for the third step (Set Goal) -->
+                <section  class="flex justify-between p-md3 w-full">
+                    <div class="flex gap-3">
+                        <button id="backButton2" class="back-button text-XS2 text-Primary font-bold p-es border-Primary border-[1px] rounded-2xl w-97">Back</button>
+                        <button class="text-XS2 text-Gray5 font-bold">Come Back Later</button>
+                    </div>
+                    <button id="submit3" class="submit-button text-XS2 text-Gray2 bg-white font-bold p-es border-Gray2 border-[1px] rounded-2xl transition-all whitespace-nowrap">Save & Continue</button>
+                </section>
+            </div>
+            <div id="section4" class="form-section hidden">
+                <!-- Content for the fourth step (Review Package) -->
+                <section  class="flex justify-between p-md3 w-full">
+                    <div class="flex gap-3">
+                        <button id="backButton3" class="back-button text-XS2 text-Primary font-bold p-es border-Primary border-[1px] rounded-2xl w-97">Back</button>
+                        <button class="text-XS2 text-Gray5 font-bold">Come Back Later</button>
+                    </div>
+                    <button id="submit4" class="submit-button text-XS2 text-Gray2 bg-white font-bold p-es border-Gray2 border-[1px] rounded-2xl transition-all whitespace-nowrap">Save & Continue</button>
+                </section>
+            </div>
+            <div id="section5" class="form-section hidden">
+                <!-- Content for the fifth step (Take Action) -->
+                <section  class="flex justify-between p-md3 w-full">
+                    <div class="flex gap-3">
+                        <button id="backButton4" class="back-button text-XS2 text-Primary font-bold p-es border-Primary border-[1px] rounded-2xl w-97">Back</button>
+                        <button class="text-XS2 text-Gray5 font-bold">Come Back Later</button>
+                    </div>
+                    <button id="submit5" class="submit-button text-XS2 text-Gray2 bg-white font-bold p-es border-Gray2 border-[1px] rounded-2xl transition-all whitespace-nowrap">Save & Continue</button>
+                </section>
+            </div>
+        </div>
+    </section>
+</body>
+<script src="./script.js"></script>
+</html>
